@@ -28,11 +28,19 @@ This is the layout of your code.
 | myproject/          |
 |   build/            | Output goes here
 |   include/          | Any include files you may eventually have
+|   ext/              | External projects
+|     glfw/           |
+|     imgui/          |
 |   src/              |
 |     main.cpp        | Your single source file
 |   build.sh          | Your build script
 ```
 
+```bash
+$ cd myproject/ext
+$ git clone https://github.com/ocornut/imgui.git
+$ git clone https://github.com/glfw/glfw.git
+```
 <br>
 <br>
 <br>
