@@ -3,6 +3,7 @@ Bloat-free Immediate Mode Graphical User interface for C++ with minimal dependen
 **Table of contents**
 
 - [[Home]]
+- [[Getting Started]]
 - [[Links]]
 - [[Tips]]
 
