@@ -23,10 +23,6 @@ Bloat-free Immediate Mode Graphical User interface for C++ with minimal dependen
 
 Designed for developers and content-creators, not the typical end-user!
 
-<br>
-<br>
-<br>
-
 Some of the weaknesses include:
 
 - Doesn't look fancy, doesn't animate
