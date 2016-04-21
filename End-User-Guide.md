@@ -1,0 +1,19 @@
+- double-click title bar to collapse window
+- click upper right corner to close a window, available when 'bool* p_opened' is passed to ImGui::Begin()
+- click and drag on lower right corner to resize window
+- click and drag on any empty space to move window
+- double-click/double-tap on lower right corner grip to auto-fit to content
+- TAB/SHIFT+TAB to cycle through keyboard editable fields
+- use mouse wheel to scroll
+- use CTRL+mouse wheel to zoom window contents (if IO.FontAllowScaling is true)
+- CTRL+Click on a slider or drag box to input value as text
+- text editor:
+  - Hold SHIFT or use mouse to select text.
+  - CTRL+Left/Right to word jump
+  - CTRL+Shift+Left/Right to select words
+  - CTRL+A our Double-Click to select all
+  - CTRL+X,CTRL+C,CTRL+V to use OS clipboard
+  - CTRL+Z,CTRL+Y to undo/redo
+  - ESCAPE to revert text to its original value
+  - You can apply arithmetic operators +,*,/ on numerical values. Use +- to subtract (because - would set a negative value!)
+  
