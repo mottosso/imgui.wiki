@@ -114,7 +114,40 @@ clang++ \
 	-lXinerama \
   	-lXcursor && \
 popd || exit 1
+```
 
+**build.bat**
+
+```cmd
+@echo off
+
+:: Prepare build directory
+pushd build
+
+cl^
+  -Zi^
+  -EHsc^
+  -nologo^
+  -I "../include"^
+  -I "../ext/imgui/include"^
+  ../src/main.cpp^
+  ../ext/imgui/src/imgui.cpp^
+  ../ext/imgui/src/draw.cpp^
+  ../ext/imgui/src/ref/glfw_gl3.cpp^
+  glfw3.lib^
+  opengl32.lib^
+  user32.lib^
+  gdi32.lib^
+  comdlg32.lib^
+  advapi32.lib^
+  shell32.lib^
+  ole32.lib^
+  oleaut32.lib^
+  -link^
+    /OUT:main.exe^
+    /LIBPATH:"../lib"^
+    /NODEFAULTLIB:LIBCMT &&^
+popd || popd && exit /b 1
 ```
 
 <br>
@@ -189,20 +222,4 @@ int main(void)
 
     exit(EXIT_SUCCESS);
 }
-
 ```
-
-<br>
-<br>
-<br>
-
-#### TODO
-
-Here are some ideas for how to improve and shorten this article.
-
-- Add screenshot of result
-- Reduce requirements, such as C++11
-- Increase compatibility, such as including a cl.exe build script.
-- Remove lines that aren't absolutely critical
-- Remove `renderer()` - Seems unnecessary and better included with ImGui?
-- Remove need to manually upload texture to GPU in `setup()`, can/should be included in ImGui?
