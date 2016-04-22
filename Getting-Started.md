@@ -187,13 +187,7 @@ int main(void)
 
     glfwMakeContextCurrent(window);
 
-    // Close window on pressing ESC
-    glfwSetKeyCallback(window, [](GLFWwindow* window, int key, int scancode, int action, int mods) {
-        if (key == GLFW_KEY_ESCAPE && action == GLFW_PRESS)
-            glfwSetWindowShouldClose(window, GL_TRUE);
-    });
-
-    Init(window, true);
+    Init(window, true); // This is ImGui
 
     glClearColor(0.1f, 0.1f, 0.1f, 1.0f);
     while (!glfwWindowShouldClose(window))
@@ -217,7 +211,7 @@ int main(void)
         glfwSwapBuffers(window);
     }
 
-    Shutdown();
+    Shutdown();  // ImGui
     glfwTerminate();
 
     exit(EXIT_SUCCESS);
