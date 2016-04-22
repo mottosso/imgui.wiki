@@ -11,7 +11,7 @@ This article will guide you through getting up and running with as many assumpti
 
 **You are**
 
-- On Linux
+- On Linux or Windows
 - Using C++11
 - Using OpenGL 3.3 or above, core profile
 - Using clang 3.4 or above
